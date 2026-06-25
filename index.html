@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mind Trick Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Mind Trick Hub</h1>
+        <p>Pick a trick, follow each step, and click Next Step to reveal the surprise.</p>
+    </header>
+
+    <main>
+        <div class="layout-container">
+
+            <section class="trick-panel">
+                <h2>Choose a Trick</h2>
+
+                <section class="button-section">
+                    <button class="trick-btn" data-trick="trick1">The Number You Can’t Escape</button>
+                    <button class="trick-btn" data-trick="trick2">The Vanishing Age Trick</button>
+                    <button class="trick-btn" data-trick="trick3">The Always-5 Spell</button>
+                    <button class="trick-btn" data-trick="trick4">The Birthday Decoder</button>
+                    <button class="trick-btn" data-trick="trick5">The 1089 Mystery</button>
+                    <button class="trick-btn" data-trick="trick6">The Hidden Four</button>
+                    <button class="trick-btn" data-trick="trick7">The Secret Number Trap</button>
+                    <button class="trick-btn" data-trick="trick8">The Mirror of Nine</button>
+                    <button class="trick-btn" data-trick="trick9">Calculator Fate</button>
+                    <button class="trick-btn" data-trick="trick10">The Final Reveal</button>
+                </section>
+            </section>
+
+            <section class="trick-display">
+                <h2 id="trick-title">Choose a trick</h2>
+
+                <div class="display-body">
+                    <div id="trick-content">
+                        <p>Your selected trick will appear here.</p>
+                    </div>
+
+                    <button id="next-btn">Next Step</button>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
